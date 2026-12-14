@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+.env/
+.env
+
+# Data, outputs, and large model folders
+data/
+output/
+models/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db

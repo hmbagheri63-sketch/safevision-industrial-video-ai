@@ -1,0 +1,9 @@
+SafeVision Analysis Report
+=========================
+
+Total Detections: 1792
+
+person: 1066
+boat: 142
+truck: 346
+suitcase: 238

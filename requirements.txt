@@ -1,0 +1,7 @@
+# SafeVision MVP dependencies
+ultralytics
+opencv-python
+faiss-cpu
+transformers
+accelerate
+numpy
